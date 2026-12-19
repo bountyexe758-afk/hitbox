@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "hitbox",
+  "version": "${version}",
+  "name": "Hitbox Expander",
+  "description": "Client-side hitbox expander with an in-game settings menu (H).",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.hitbox.HitboxMod"] },
+  "mixins": ["hitbox.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
